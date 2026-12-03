@@ -1,0 +1,13 @@
+id,factory,department,pillar,kpi_id,kpi,root_cause,action,owner,due_date,status
+A-101,Factory C,Quality,Quality,CC,Customer Complaints,Seal failures on filling line 2 after a nozzle change,Requalify nozzles and add an in-process seal check every 30 minutes,Quality Manager,2026-11-25,Overdue
+A-102,Factory C,Quality,Quality,GMP,GMP Compliance,Housekeeping and gowning gaps found in the October audit,Close audit findings and re-audit the filling hall,Quality Manager,2026-12-15,Open
+A-103,Factory C,Quality,Quality,RET,Returns,Returned lots traced to the same seal defect,Quarantine affected lots and agree replacement with customers,Supply Chain Manager,2026-12-10,Open
+A-104,Factory B,Maintenance,Productivity,DT,Downtime,Repeated gearbox stops on the packing line,Replace gearbox and start weekly vibration checks,Maintenance Manager,2026-11-28,Overdue
+A-105,Factory B,Production,Productivity,OEE,OEE,Long changeovers between pack sizes,Run a SMED workshop on line 3 changeovers,Production Manager,2026-12-20,Open
+A-106,Factory B,HSE,Safety,INC,Safety Incidents,Forklift near-collision at the loading bay became a recordable incident,Mark pedestrian lanes and retrain forklift drivers,HSE Manager,2026-12-05,Open
+A-107,Factory D,Supply Chain,Delivery,OTIF,OTIF,Late carrier pickups on export orders,Add a second carrier and book pickups 48 hours ahead,Logistics Manager,2026-12-18,Open
+A-108,Factory D,Supply Chain,Delivery,ELT,Export Lead Time,Export documents prepared after loading,Prepare documents in parallel with production release,Logistics Manager,2026-11-30,Overdue
+A-109,Factory D,HR,Morale,ABS,Absenteeism,November HR figures not submitted,Submit missing November turnover and absenteeism data,HR Manager,2026-12-08,Open
+A-110,Factory D,Continuous Improvement,Lean,KZ,Kaizen Suggestions,Suggestion scheme not relaunched after the shift change,Relaunch the Kaizen board with one team leader per shift,CI Lead,2026-12-22,Open
+A-098,Factory A,Production,Cost,WST,Waste,Overfill on the 1 L line,Recalibrate fillers and tighten the checkweigher limits,Production Manager,2026-10-30,Closed
+A-095,Factory B,Planning,Productivity,MPS,MPS Achievement,Raw material arrived late for two campaigns,Add safety stock for the top five materials,Planning Manager,2026-10-15,Closed
