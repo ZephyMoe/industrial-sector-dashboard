@@ -35,286 +35,144 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .dash-skeleton{color:transparent!important;background:color-mix(in srgb,var(--color-fg-muted) 16%,transparent);border-radius:6px;min-width:2.5em;display:inline-block}
 div.dash-skeleton{display:block}
 .dash-skeleton>*{visibility:hidden}
-.isd-key:not(.isd-dash){border-top-color:var(--series-1)}
+#dash-root{max-width:1480px;padding-block:24px 40px}
 
-.isd{display:flex;flex-direction:column;gap:var(--cds-gap-xl);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.isd{display:flex;flex-direction:column;gap:var(--cds-gap-lg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
 .isd *{box-sizing:border-box}
-.isd-head{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.isd-head{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md) var(--cds-gap-xl);align-items:flex-end;justify-content:space-between}
+.isd-headtext{display:flex;flex-direction:column;gap:6px;flex:1 1 420px;min-width:0}
 .isd-eyebrow{font-size:var(--cds-font-size-caption);letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);margin:0}
 .isd-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.15;margin:0;text-wrap:balance}
-.isd-lede{margin:0;max-width:70ch;line-height:1.5;font-size:var(--cds-font-size-heading)}
+.isd-lede{margin:0;max-width:75ch;line-height:1.45}
 .isd-lede b{font-weight:var(--cds-font-weight-medium)}
-.isd-sample{align-self:flex-start;display:flex;gap:var(--cds-gap-sm);align-items:baseline;margin:0;padding:var(--cds-pad-xs) var(--cds-pad-md);border:1px dashed var(--color-warn);border-radius:var(--cds-radius);font-size:var(--cds-font-size-caption);line-height:1.45;max-width:80ch}
-.isd-sample b{font-weight:var(--cds-font-weight-medium);white-space:nowrap}
-.isd-filters{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);align-items:flex-end;padding-block:var(--cds-pad-md);border-block:1px solid var(--color-border-line)}
-.isd-field{display:flex;flex-direction:column;gap:4px;min-width:0}
-.isd-lab{font-size:var(--cds-font-size-caption);letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted)}
-.isd-chips{display:flex;flex-wrap:wrap;gap:6px}
-.isd-chip{font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:999px;padding:5px 12px;cursor:pointer}
-.isd-chip:hover{border-color:var(--color-fg-muted)}
-.isd-chip[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.isd-field{display:flex;flex-direction:column;gap:4px}
+.isd-lab{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted)}
 .isd button:focus-visible,.isd select:focus-visible,.isd summary:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
-.isd-reset{font:inherit;font-size:var(--cds-font-size-caption);background:none;border:0;color:var(--color-fg-muted);text-decoration:underline;cursor:pointer;padding:6px 0}
-.isd-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
-.isd-tile{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:6px;min-width:0}
-.isd-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:2.4rem;line-height:1.05;display:flex;align-items:center;gap:10px}
-.isd-dot{width:10px;height:10px;border-radius:50%;flex:none;background:var(--color-fg-muted)}
+.isd-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:0;margin:0;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel);overflow:hidden}
+.isd-stats div{display:flex;flex-direction:column;gap:2px;padding:10px 14px;min-width:0;box-shadow:-1px 0 0 var(--color-border-line),0 -1px 0 var(--color-border-line)}
+.isd-stats dt{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted);display:flex;align-items:center;gap:6px}
+.isd-stats dd{margin:0;font-family:var(--font-anthropic-serif);font-size:1.6rem;line-height:1.1}
+.isd-stats small{font-size:.75rem;color:var(--color-fg-muted);line-height:1.3}
+.isd-dot{width:8px;height:8px;border-radius:50%;flex:none;background:var(--color-fg-muted)}
 .isd-dot.isd-ok{background:var(--color-ok)}.isd-dot.isd-warn{background:var(--color-warn)}.isd-dot.isd-bad{background:var(--color-bad)}
-.isd-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.4}
 .isd-t-ok{color:var(--color-ok)}.isd-t-bad{color:var(--color-bad)}
-.isd-sec{display:flex;flex-direction:column;gap:var(--cds-gap-md);min-width:0}
-.isd-q{font-size:var(--cds-font-size-caption);letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted);margin:0}
-.isd-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;text-wrap:balance}
-.isd-hint{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0;line-height:1.45;max-width:75ch}
-.isd-pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:var(--cds-gap-md)}
-.isd-pcard{font:inherit;color:inherit;text-align:left;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg) var(--cds-pad-lg);display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:baseline;cursor:pointer;min-width:0;position:relative;overflow:hidden}
-.isd-pcard:hover{border-color:var(--color-fg-muted)}
-.isd-pcard[aria-pressed="true"]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
-.isd-pletter{grid-column:2;grid-row:1 / span 2;font-family:var(--font-anthropic-serif);font-size:3.2rem;line-height:.9;color:var(--color-border-line);align-self:start}
-.isd-pcard.isd-ok .isd-pletter{color:color-mix(in srgb,var(--color-ok) 55%,transparent)}
-.isd-pcard.isd-warn .isd-pletter{color:color-mix(in srgb,var(--color-warn) 60%,transparent)}
-.isd-pcard.isd-bad .isd-pletter{color:color-mix(in srgb,var(--color-bad) 60%,transparent)}
-.isd-pname{grid-column:1;font-size:var(--cds-font-size-caption);letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted)}
-.isd-pscore{grid-column:1;font-family:var(--font-anthropic-serif);font-size:1.9rem;line-height:1.1}
-.isd-pcard .isd-pill{grid-column:1 / -1;justify-self:start;margin-top:4px}
-.isd-pmeta{grid-column:1 / -1;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.isd-dots{grid-column:1 / -1;display:flex;gap:4px;min-height:8px}
-.isd-dots i{width:100%;max-width:26px;height:6px;border-radius:3px;background:var(--color-border-line)}
-.isd-dots i.isd-ok{background:var(--color-ok)}.isd-dots i.isd-warn{background:var(--color-warn)}.isd-dots i.isd-bad{background:var(--color-bad)}
-.isd-pill{display:inline-flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);line-height:1;padding:4px 9px 4px 7px;border-radius:999px;white-space:nowrap;background:color-mix(in srgb,var(--color-fg-muted) 14%,transparent)}
+.isd-scroll{overflow-x:auto;min-width:0;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel)}
+.isd-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
+.isd-table th,.isd-table td{padding:6px 10px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--color-border-line)}
+.isd-table thead th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);letter-spacing:.06em;text-transform:uppercase;font-size:.7rem;white-space:nowrap;padding-block:9px}
+.isd-table .isd-num{text-align:right;white-space:nowrap}
+.isd-table tbody th{font-weight:var(--cds-font-weight-medium);white-space:nowrap}
+.isd-table tbody:last-child tr:last-child>*{border-bottom:0}
+.isd-group th{background:color-mix(in srgb,var(--color-fg) 5%,transparent);padding:7px 10px;white-space:normal}
+.isd-g{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.isd-pletter{font-family:var(--font-anthropic-serif);font-weight:400;font-size:1.5rem;line-height:1;width:1.4rem;text-align:center;color:var(--color-fg-muted)}
+.isd-group.isd-ok .isd-pletter{color:var(--color-ok)}.isd-group.isd-warn .isd-pletter{color:var(--color-warn)}.isd-group.isd-bad .isd-pletter{color:var(--color-bad)}
+.isd-gname{font-size:var(--cds-font-size-body);letter-spacing:.08em;text-transform:uppercase;min-width:8.5em}
+.isd-gmeta{font-weight:400;color:var(--color-fg-muted)}
+.isd-gmeta b{font-weight:var(--cds-font-weight-medium);color:var(--color-fg)}
+.isd-pill{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:400;line-height:1;padding:4px 9px 4px 7px;border-radius:999px;white-space:nowrap;background:color-mix(in srgb,var(--color-fg-muted) 14%,transparent)}
 .isd-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--color-fg-muted)}
 .isd-pill.isd-ok{background:color-mix(in srgb,var(--color-ok) 16%,transparent)}.isd-pill.isd-ok::before{background:var(--color-ok)}
 .isd-pill.isd-warn{background:color-mix(in srgb,var(--color-warn) 18%,transparent)}.isd-pill.isd-warn::before{background:var(--color-warn)}
 .isd-pill.isd-bad{background:color-mix(in srgb,var(--color-bad) 16%,transparent)}.isd-pill.isd-bad::before{background:var(--color-bad)}
-.isd-pill.isd-done{color:var(--color-fg-muted)}
-.isd-cols{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xl)}
-.isd-cols>.isd-sec{flex:1 1 320px}
-.isd-cols>.isd-wide{flex:3 1 480px}
-.isd-cols>.isd-narrow{flex:2 1 300px}
-.isd-scroll{overflow-x:auto;min-width:0;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel)}
-.isd-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
-.isd-table th,.isd-table td{padding:9px 12px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--color-border-line)}
-.isd-table thead th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);letter-spacing:.06em;text-transform:uppercase;font-size:.72rem;white-space:nowrap}
-.isd-table tbody tr:last-child td,.isd-table tbody tr:last-child th{border-bottom:0}
-.isd-table .isd-num{text-align:right;white-space:nowrap}
-.isd-table tbody th{font-weight:var(--cds-font-weight-medium)}
-.isd-rowbtn{font:inherit;font-weight:var(--cds-font-weight-medium);color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
-.isd-rowbtn:hover{text-decoration:underline}
-.isd-table tr.isd-on{background:color-mix(in srgb,var(--color-fg) 6%,transparent)}
-.isd-table tr.isd-closed{color:var(--color-fg-muted)}
-.isd-heat td{text-align:center;padding:0;min-width:46px}
-.isd-heat td span{display:block;margin:3px;padding:8px 4px;border-radius:calc(var(--cds-radius) / 2)}
-.isd-heat td.isd-ok span{background:color-mix(in srgb,var(--color-ok) 20%,transparent)}
-.isd-heat td.isd-warn span{background:color-mix(in srgb,var(--color-warn) 26%,transparent)}
-.isd-heat td.isd-bad span{background:color-mix(in srgb,var(--color-bad) 26%,transparent)}
-.isd-heat thead th{text-align:center}.isd-heat thead th:first-child{text-align:left}
-.isd-wrapcell{min-width:200px;line-height:1.4}
-.isd-gaps{display:flex;flex-direction:column;gap:6px;min-height:150px}
-.isd-gap{font:inherit;color:inherit;background:none;border:0;border-radius:calc(var(--cds-radius) / 2);padding:6px 8px;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;text-align:left}
-.isd-gap:hover,.isd-gap.isd-on{background:color-mix(in srgb,var(--color-fg) 6%,transparent)}
-.isd-gap small{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
-.isd-gap .isd-val{font-weight:var(--cds-font-weight-medium);white-space:nowrap}
-.isd-track{grid-column:1 / -1;height:8px;border-radius:4px;background:color-mix(in srgb,var(--color-fg-muted) 14%,transparent);overflow:hidden}
-.isd-track i{display:block;height:100%;border-radius:4px;background:var(--color-warn)}
-.isd-track i.isd-bad{background:var(--color-bad)}
-.isd-panel{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-md);min-width:0}
-.isd-kname{font-family:var(--font-anthropic-serif);font-weight:400;font-size:1.5rem;line-height:1.2;margin:0}
-.isd-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:var(--cds-gap-md);margin:0}
-.isd-facts div{display:flex;flex-direction:column;gap:2px;min-width:0}
-.isd-facts dt{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--color-fg-muted)}
-.isd-facts dd{margin:0;font-size:var(--cds-font-size-heading)}
-.isd-chart{position:relative;min-height:230px}
-.isd-chart svg{display:block;max-width:100%}
-.isd-tick{font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary);font-family:var(--font-anthropic-sans)}
-.isd-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
-.isd-legend span{display:inline-flex;align-items:center;gap:6px}
-.isd-key{width:18px;height:0;border-top:2px solid var(--color-fg-muted)}
-.isd-key.isd-dash{border-top-style:dashed}
-.isd-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:calc(var(--cds-radius) / 2);padding:6px 9px;font-size:var(--cds-font-size-caption);line-height:1.5;white-space:nowrap}
-.isd-tip b{font-weight:var(--cds-font-weight-medium)}
-.isd-tip span{color:var(--cds-text-secondary)}
-.isd-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0;padding:var(--cds-pad-md)}
-.isd-foot{border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-md);font-size:var(--cds-font-size-caption);line-height:1.55;color:var(--color-fg-muted)}
+.isd-wrapcell{min-width:170px;line-height:1.35}
+.isd-muted{color:var(--color-fg-muted)}
+.isd-table svg{display:block}
+.isd-note{color:var(--color-fg-muted);margin:0;padding:var(--cds-pad-md)}
+.isd-foot{font-size:var(--cds-font-size-caption);line-height:1.55;color:var(--color-fg-muted)}
 .isd-foot summary{cursor:pointer;color:var(--color-fg)}
 .isd-foot ul{margin:var(--cds-gap-sm) 0 0;padding-left:1.2em;max-width:85ch;display:flex;flex-direction:column;gap:4px}
+.isd-sample{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.isd-sample b{font-weight:var(--cds-font-weight-medium);color:var(--color-fg);border:1px dashed var(--color-warn);border-radius:6px;padding:1px 7px;margin-right:6px;white-space:nowrap}
 </style>
 </head>
 <body>
 <main id="dash-root">
 <div class="isd">
   <header class="isd-head">
-    <p class="isd-eyebrow">PQCDSM · Lean · Monthly performance</p>
-    <h1 class="isd-title" id="top">Industrial Sector Management Dashboard</h1>
-    <p class="isd-lede">In <b data-draw="s" data-fmt="month" data-source="summary" data-field="month" data-row="0">—</b>, <b data-draw="s" data-source="summary" data-field="on_target" data-row="0">—</b> of <b data-draw="s" data-source="summary" data-field="kpis" data-row="0">—</b> KPIs met target, with <b data-draw="s" data-source="summary" data-field="off_target" data-row="0">—</b> off target. <b data-draw="s" data-fmt="text" data-source="summary" data-field="worst_pillar" data-row="0">—</b> is the pillar furthest behind, at <b data-draw="s" data-fmt="pct" data-source="summary" data-field="worst_score" data-row="0">—</b> attainment.</p>
-    <p class="isd-sample"><b>Sample data</b><span>The source presentation defines the KPI framework but contains no figures. Every number here is an illustrative placeholder, to be replaced by the monthly factory submissions.</span></p>
-  </header>
-
-  <div class="isd-filters" id="filters">
+    <div class="isd-headtext">
+      <p class="isd-eyebrow">PQCDSM · Lean · Monthly performance</p>
+      <h1 class="isd-title" id="top">Industrial Sector Management Dashboard</h1>
+      <p class="isd-lede">In <b data-draw="s" data-fmt="month" data-source="summary" data-field="month" data-row="0">—</b>, <b data-draw="s" data-source="summary" data-field="on_target" data-row="0">—</b> of <b data-draw="s" data-source="summary" data-field="kpis" data-row="0">—</b> KPIs met target, with <b data-draw="s" data-source="summary" data-field="off_target" data-row="0">—</b> off target. <b data-draw="s" data-fmt="text" data-source="summary" data-field="worst_pillar" data-row="0">—</b> is the pillar furthest behind, at <b data-draw="s" data-fmt="pct" data-source="summary" data-field="worst_score" data-row="0">—</b> attainment.</p>
+      <p class="isd-sample"><b>Sample data</b>Every figure is an illustrative placeholder until the monthly submissions replace it.</p>
+    </div>
     <label class="isd-field"><span class="isd-lab">Period</span>
       <select class="dash-select" id="f-month" data-draw="month" aria-label="Reporting month" data-source="kpis"></select></label>
-    <label class="isd-field"><span class="isd-lab">Factory</span>
-      <select class="dash-select" id="f-factory" data-draw="factory" aria-label="Factory" data-source="kpis"></select></label>
-    <div class="isd-field"><span class="isd-lab">Pillar</span>
-      <div class="isd-chips" role="group" aria-label="Pillar">
-        <button type="button" class="isd-chip" data-set-pillar="" aria-pressed="true">All</button>
-        <button type="button" class="isd-chip" data-set-pillar="Productivity" aria-pressed="false">Productivity</button>
-        <button type="button" class="isd-chip" data-set-pillar="Quality" aria-pressed="false">Quality</button>
-        <button type="button" class="isd-chip" data-set-pillar="Cost" aria-pressed="false">Cost</button>
-        <button type="button" class="isd-chip" data-set-pillar="Delivery" aria-pressed="false">Delivery</button>
-        <button type="button" class="isd-chip" data-set-pillar="Safety" aria-pressed="false">Safety</button>
-        <button type="button" class="isd-chip" data-set-pillar="Morale" aria-pressed="false">Morale</button>
-        <button type="button" class="isd-chip" data-set-pillar="Lean" aria-pressed="false">Lean</button>
-      </div></div>
-    <button type="button" class="isd-reset" id="f-reset" hidden>Clear filters</button>
-  </div>
+  </header>
 
-  <section class="isd-tiles" id="headline" aria-label="Headline figures">
-    <div class="isd-tile" id="tile-coverage"><span class="isd-lab">KPI coverage</span>
-      <span class="isd-big"><span class="dash-skeleton" data-draw="s" data-fmt="pct" data-source="summary" data-field="coverage" data-row="0">—</span></span>
-      <span class="isd-sub"><span data-draw="s" data-source="summary" data-field="reported" data-row="0">—</span> of <span data-draw="s" data-source="summary" data-field="expected" data-row="0">—</span> factory submissions received · <span data-draw="s" data-fmt="deltapts" data-good="up" data-source="summary" data-field="coverage_change" data-row="0">—</span> vs previous month</span></div>
-    <div class="isd-tile" id="tile-green"><span class="isd-lab">Green KPIs</span>
-      <span class="isd-big"><i class="isd-dot isd-ok"></i><span class="dash-skeleton" data-draw="s" data-source="summary" data-field="on_target" data-row="0">—</span></span>
-      <span class="isd-sub">at or better than target · <span data-draw="s" data-fmt="delta" data-good="up" data-source="summary" data-field="on_target_change" data-row="0">—</span> vs previous month</span></div>
-    <div class="isd-tile" id="tile-red"><span class="isd-lab">Red KPIs</span>
-      <span class="isd-big"><i class="isd-dot isd-bad"></i><span class="dash-skeleton" data-draw="s" data-source="summary" data-field="off_target" data-row="0">—</span></span>
-      <span class="isd-sub">more than 5% off target · <span data-draw="s" data-fmt="delta" data-good="down" data-source="summary" data-field="off_target_change" data-row="0">—</span> vs previous month</span></div>
-    <div class="isd-tile" id="tile-actions"><span class="isd-lab">Open actions</span>
-      <span class="isd-big"><span class="dash-skeleton" data-draw="s" data-source="summary" data-field="open_actions" data-row="0">—</span></span>
-      <span class="isd-sub"><span data-draw="s" data-good="zero" data-source="summary" data-field="overdue_actions" data-row="0">—</span> past their due date</span></div>
-  </section>
+  <dl class="isd-stats" id="headline">
+    <div><dt>KPI coverage</dt><dd><span class="dash-skeleton" data-draw="s" data-fmt="pct" data-source="summary" data-field="coverage" data-row="0">—</span></dd><small><span data-draw="s" data-source="summary" data-field="reported" data-row="0">—</span> of <span data-draw="s" data-source="summary" data-field="expected" data-row="0">—</span> reported</small></div>
+    <div><dt><i class="isd-dot isd-ok"></i>Green</dt><dd><span class="dash-skeleton" data-draw="s" data-source="summary" data-field="on_target" data-row="0">—</span></dd><small><span data-draw="s" data-fmt="delta" data-good="up" data-source="summary" data-field="on_target_change" data-row="0">—</span> vs previous month</small></div>
+    <div><dt><i class="isd-dot isd-warn"></i>Amber</dt><dd><span class="dash-skeleton" data-draw="s" data-source="summary" data-field="watch" data-row="0">—</span></dd><small>within 5% of target</small></div>
+    <div><dt><i class="isd-dot isd-bad"></i>Red</dt><dd><span class="dash-skeleton" data-draw="s" data-source="summary" data-field="off_target" data-row="0">—</span></dd><small><span data-draw="s" data-fmt="delta" data-good="down" data-source="summary" data-field="off_target_change" data-row="0">—</span> vs previous month</small></div>
+    <div><dt>Open actions</dt><dd><span class="dash-skeleton" data-draw="s" data-source="summary" data-field="open_actions" data-row="0">—</span></dd><small>not yet closed</small></div>
+    <div><dt>Overdue</dt><dd><span class="dash-skeleton" data-draw="s" data-good="zero" data-source="summary" data-field="overdue_actions" data-row="0">—</span></dd><small>past their due date</small></div>
+  </dl>
 
-  <section class="isd-sec" id="scorecard">
-    <p class="isd-q">Where are we versus target?</p>
-    <h2 class="isd-h2">PQCDSM scorecard</h2>
-    <p class="isd-hint">Attainment is the average of each KPI's result against its target, capped at 100%. Select a pillar to focus the rest of the page on it.</p>
-    <div class="isd-pcards">
-      <button type="button" class="isd-pcard" id="pillar-productivity" data-set-pillar="Productivity" aria-pressed="false">
-        <span class="isd-pname">Productivity</span>
-        <span class="isd-pletter" aria-hidden="true">P</span>
-        <span class="isd-pscore"><span class="dash-skeleton" data-draw="p" data-fmt="pct" data-pillar="Productivity" data-field="score">—</span></span>
+  <div class="isd-scroll" id="scorecard">
+    <table class="isd-table" data-source="scorecard" data-row-key="kpi_id">
+      <thead><tr><th data-field="kpi">KPI</th><th class="isd-num" data-field="target">Target</th><th class="isd-num" data-field="actual">Actual</th><th class="isd-num" data-field="previous">Prev. month</th><th class="isd-num" data-field="gap_pct">Gap</th><th>Trend</th><th data-field="status">Status</th><th data-field="root_cause">Root cause</th><th data-field="action">Corrective action</th><th data-field="owner">Owner</th><th data-field="due_date">Due</th></tr></thead>
+      <tbody class="isd-group" id="pillar-productivity" data-pillar="Productivity"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+        <span class="isd-pletter" aria-hidden="true">P</span><span class="isd-gname">Productivity</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Productivity" data-field="status">—</span>
-        <span class="isd-pmeta"><span data-draw="p" data-pillar="Productivity" data-field="on_target">—</span> of <span data-draw="p" data-pillar="Productivity" data-field="kpis">—</span> on target</span>
-        <span class="isd-dots" data-draw="p-dots" data-pillar="Productivity"></span>
-      </button>
-      <button type="button" class="isd-pcard" id="pillar-quality" data-set-pillar="Quality" aria-pressed="false">
-        <span class="isd-pname">Quality</span>
-        <span class="isd-pletter" aria-hidden="true">Q</span>
-        <span class="isd-pscore"><span class="dash-skeleton" data-draw="p" data-fmt="pct" data-pillar="Quality" data-field="score">—</span></span>
+        <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Productivity" data-field="score">—</b> attainment</span>
+        <span class="isd-gmeta"><b data-draw="p" data-pillar="Productivity" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Productivity" data-field="kpis">—</b> KPIs on target</span>
+      </span></th></tr></tbody>
+      <tbody data-draw="rows" data-pillar="Productivity"></tbody>
+      <tbody class="isd-group" id="pillar-quality" data-pillar="Quality"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+        <span class="isd-pletter" aria-hidden="true">Q</span><span class="isd-gname">Quality</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Quality" data-field="status">—</span>
-        <span class="isd-pmeta"><span data-draw="p" data-pillar="Quality" data-field="on_target">—</span> of <span data-draw="p" data-pillar="Quality" data-field="kpis">—</span> on target</span>
-        <span class="isd-dots" data-draw="p-dots" data-pillar="Quality"></span>
-      </button>
-      <button type="button" class="isd-pcard" id="pillar-cost" data-set-pillar="Cost" aria-pressed="false">
-        <span class="isd-pname">Cost</span>
-        <span class="isd-pletter" aria-hidden="true">C</span>
-        <span class="isd-pscore"><span class="dash-skeleton" data-draw="p" data-fmt="pct" data-pillar="Cost" data-field="score">—</span></span>
+        <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Quality" data-field="score">—</b> attainment</span>
+        <span class="isd-gmeta"><b data-draw="p" data-pillar="Quality" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Quality" data-field="kpis">—</b> KPIs on target</span>
+      </span></th></tr></tbody>
+      <tbody data-draw="rows" data-pillar="Quality"></tbody>
+      <tbody class="isd-group" id="pillar-cost" data-pillar="Cost"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+        <span class="isd-pletter" aria-hidden="true">C</span><span class="isd-gname">Cost</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Cost" data-field="status">—</span>
-        <span class="isd-pmeta"><span data-draw="p" data-pillar="Cost" data-field="on_target">—</span> of <span data-draw="p" data-pillar="Cost" data-field="kpis">—</span> on target</span>
-        <span class="isd-dots" data-draw="p-dots" data-pillar="Cost"></span>
-      </button>
-      <button type="button" class="isd-pcard" id="pillar-delivery" data-set-pillar="Delivery" aria-pressed="false">
-        <span class="isd-pname">Delivery</span>
-        <span class="isd-pletter" aria-hidden="true">D</span>
-        <span class="isd-pscore"><span class="dash-skeleton" data-draw="p" data-fmt="pct" data-pillar="Delivery" data-field="score">—</span></span>
+        <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Cost" data-field="score">—</b> attainment</span>
+        <span class="isd-gmeta"><b data-draw="p" data-pillar="Cost" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Cost" data-field="kpis">—</b> KPIs on target</span>
+      </span></th></tr></tbody>
+      <tbody data-draw="rows" data-pillar="Cost"></tbody>
+      <tbody class="isd-group" id="pillar-delivery" data-pillar="Delivery"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+        <span class="isd-pletter" aria-hidden="true">D</span><span class="isd-gname">Delivery</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Delivery" data-field="status">—</span>
-        <span class="isd-pmeta"><span data-draw="p" data-pillar="Delivery" data-field="on_target">—</span> of <span data-draw="p" data-pillar="Delivery" data-field="kpis">—</span> on target</span>
-        <span class="isd-dots" data-draw="p-dots" data-pillar="Delivery"></span>
-      </button>
-      <button type="button" class="isd-pcard" id="pillar-safety" data-set-pillar="Safety" aria-pressed="false">
-        <span class="isd-pname">Safety</span>
-        <span class="isd-pletter" aria-hidden="true">S</span>
-        <span class="isd-pscore"><span class="dash-skeleton" data-draw="p" data-fmt="pct" data-pillar="Safety" data-field="score">—</span></span>
+        <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Delivery" data-field="score">—</b> attainment</span>
+        <span class="isd-gmeta"><b data-draw="p" data-pillar="Delivery" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Delivery" data-field="kpis">—</b> KPIs on target</span>
+      </span></th></tr></tbody>
+      <tbody data-draw="rows" data-pillar="Delivery"></tbody>
+      <tbody class="isd-group" id="pillar-safety" data-pillar="Safety"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+        <span class="isd-pletter" aria-hidden="true">S</span><span class="isd-gname">Safety</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Safety" data-field="status">—</span>
-        <span class="isd-pmeta"><span data-draw="p" data-pillar="Safety" data-field="on_target">—</span> of <span data-draw="p" data-pillar="Safety" data-field="kpis">—</span> on target</span>
-        <span class="isd-dots" data-draw="p-dots" data-pillar="Safety"></span>
-      </button>
-      <button type="button" class="isd-pcard" id="pillar-morale" data-set-pillar="Morale" aria-pressed="false">
-        <span class="isd-pname">Morale</span>
-        <span class="isd-pletter" aria-hidden="true">M</span>
-        <span class="isd-pscore"><span class="dash-skeleton" data-draw="p" data-fmt="pct" data-pillar="Morale" data-field="score">—</span></span>
+        <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Safety" data-field="score">—</b> attainment</span>
+        <span class="isd-gmeta"><b data-draw="p" data-pillar="Safety" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Safety" data-field="kpis">—</b> KPIs on target</span>
+      </span></th></tr></tbody>
+      <tbody data-draw="rows" data-pillar="Safety"></tbody>
+      <tbody class="isd-group" id="pillar-morale" data-pillar="Morale"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+        <span class="isd-pletter" aria-hidden="true">M</span><span class="isd-gname">Morale</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Morale" data-field="status">—</span>
-        <span class="isd-pmeta"><span data-draw="p" data-pillar="Morale" data-field="on_target">—</span> of <span data-draw="p" data-pillar="Morale" data-field="kpis">—</span> on target</span>
-        <span class="isd-dots" data-draw="p-dots" data-pillar="Morale"></span>
-      </button>
-      <button type="button" class="isd-pcard" id="pillar-lean" data-set-pillar="Lean" aria-pressed="false">
-        <span class="isd-pname">Lean</span>
-        <span class="isd-pletter" aria-hidden="true">L</span>
-        <span class="isd-pscore"><span class="dash-skeleton" data-draw="p" data-fmt="pct" data-pillar="Lean" data-field="score">—</span></span>
+        <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Morale" data-field="score">—</b> attainment</span>
+        <span class="isd-gmeta"><b data-draw="p" data-pillar="Morale" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Morale" data-field="kpis">—</b> KPIs on target</span>
+      </span></th></tr></tbody>
+      <tbody data-draw="rows" data-pillar="Morale"></tbody>
+      <tbody class="isd-group" id="pillar-lean" data-pillar="Lean"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+        <span class="isd-pletter" aria-hidden="true">L</span><span class="isd-gname">Lean</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Lean" data-field="status">—</span>
-        <span class="isd-pmeta"><span data-draw="p" data-pillar="Lean" data-field="on_target">—</span> of <span data-draw="p" data-pillar="Lean" data-field="kpis">—</span> on target</span>
-        <span class="isd-dots" data-draw="p-dots" data-pillar="Lean"></span>
-      </button>
-    </div>
-  </section>
-
-  <div class="isd-cols">
-    <section class="isd-sec" id="factories">
-      <p class="isd-q">Which factory is driving the gap?</p>
-      <h2 class="isd-h2">Attainment by factory and pillar, %</h2>
-      <div class="isd-scroll">
-        <table class="isd-table isd-heat" data-source="factories" data-row-key="factory">
-          <thead><tr><th data-field="factory">Factory</th><th data-field="Productivity" title="Productivity">P</th><th data-field="Quality" title="Quality">Q</th><th data-field="Cost" title="Cost">C</th><th data-field="Delivery" title="Delivery">D</th><th data-field="Safety" title="Safety">S</th><th data-field="Morale" title="Morale">M</th><th data-field="Lean">Lean</th><th data-field="overall">All</th></tr></thead>
-          <tbody data-draw="heat"></tbody>
-        </table>
-      </div>
-      <p class="isd-hint">Select a factory name to filter the page to it.</p>
-    </section>
-    <section class="isd-sec" id="variances">
-      <p class="isd-q">What needs attention first?</p>
-      <h2 class="isd-h2">Top negative variances</h2>
-      <div class="isd-gaps dash-skeleton" data-draw="gaps" data-source="scorecard"></div>
-      <p class="isd-hint">Gap is how far the result is from target, as a share of the target. Select one to see its trend.</p>
-    </section>
+        <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Lean" data-field="score">—</b> attainment</span>
+        <span class="isd-gmeta"><b data-draw="p" data-pillar="Lean" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Lean" data-field="kpis">—</b> KPIs on target</span>
+      </span></th></tr></tbody>
+      <tbody data-draw="rows" data-pillar="Lean"></tbody>
+    </table>
   </div>
-
-  <div class="isd-cols">
-    <section class="isd-sec isd-wide" id="kpis">
-      <p class="isd-q">KPI by KPI</p>
-      <h2 class="isd-h2">Target, actual and status</h2>
-      <div class="isd-scroll">
-        <table class="isd-table" data-source="scorecard" data-row-key="kpi_id">
-          <thead><tr><th data-field="kpi">KPI</th><th data-field="pillar">Pillar</th><th class="isd-num" data-field="target">Target</th><th class="isd-num" data-field="actual">Actual</th><th class="isd-num" data-field="previous">Prev. month</th><th class="isd-num" data-field="gap_pct">Gap</th><th>Trend</th><th data-field="status">Status</th></tr></thead>
-          <tbody data-draw="kpirows"></tbody>
-        </table>
-      </div>
-    </section>
-    <section class="isd-sec isd-narrow" id="drilldown">
-      <p class="isd-q">KPI drill-down</p>
-      <h2 class="isd-h2">Monthly trend against target</h2>
-      <div class="isd-panel">
-        <h3 class="isd-kname" data-draw="sel" data-f="kpi">—</h3>
-        <dl class="isd-facts">
-          <div><dt>Target</dt><dd data-draw="sel" data-f="target">—</dd></div>
-          <div><dt>Actual</dt><dd data-draw="sel" data-f="actual">—</dd></div>
-          <div><dt>Gap</dt><dd data-draw="sel" data-f="gap_pct">—</dd></div>
-          <div><dt>Owner dept.</dt><dd data-draw="sel" data-f="department">—</dd></div>
-        </dl>
-        <div class="isd-chart dash-skeleton" id="trend-chart" data-draw="trendchart" data-source="trend"></div>
-        <p class="isd-legend"><span><i class="isd-key"></i>Actual</span><span><i class="isd-key isd-dash"></i>Target</span></p>
-      </div>
-    </section>
-  </div>
-
-  <section class="isd-sec" id="actions">
-    <p class="isd-q">Why did the gap happen, and who is correcting it by when?</p>
-    <h2 class="isd-h2">Actions and escalations</h2>
-    <div class="isd-scroll">
-      <table class="isd-table" data-source="actions" data-row-key="id">
-        <thead><tr><th data-field="kpi">KPI</th><th data-field="factory">Factory</th><th data-field="root_cause">Root cause</th><th data-field="action">Corrective action</th><th data-field="owner">Owner</th><th data-field="due_date">Due</th><th data-field="status">Status</th></tr></thead>
-        <tbody data-draw="actrows"></tbody>
-      </table>
-    </div>
-  </section>
 
   <details class="isd-foot" id="notes">
-    <summary>How statuses are worked out, and which KPIs are left out</summary>
+    <summary>How to read this table, and which KPIs are left out</summary>
     <ul>
       <li>A KPI is green when it meets or beats its target, amber when it is within 5% of target, and red beyond that. A KPI with a target of zero, such as safety incidents, is green at zero and red otherwise.</li>
-      <li>A pillar or factory cell is green at 99% attainment or more, amber from 95%, and red below 95%.</li>
-      <li>With all factories selected, percentages, days and turns are averaged across factories; counts and their targets are added up.</li>
-      <li>KPI coverage is the share of expected factory submissions that arrived with an actual value.</li>
+      <li>Gap is how far the result is from target, as a share of the target. A plus sign is better than target.</li>
+      <li>Pillar attainment is the average of each KPI's result against its target, capped at 100%. A pillar is green at 99% or more, amber from 95%, and red below 95%.</li>
+      <li>Trend is the last six months of actual results. The action columns show the open corrective action logged against the KPI; a due date in red is overdue.</li>
       <li>Left out until their owners confirm a definition, as the presentation asks: NFT, IQI, DOP, DTH, PPV %, GP %, RM / PM Average, Warehouse Gap, Out % / In %, No. of Invoice % and the unclear handwritten entries.</li>
-      <li>Targets, factory names, owners and all results are placeholders written for this layout.</li>
+      <li>Targets, owners and all results are placeholders written for this layout.</li>
     </ul>
   </details>
 </div>

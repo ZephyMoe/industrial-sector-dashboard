@@ -1,7 +1,7 @@
 // Minimal data layer for the standalone page: loads the CSV files, runs the
 // calculations declared in app.js, and redraws when a filter or the width changes.
 (() => {
-  const DEFAULTS = {month: '2026-11', factory: '', pillar: '', kpi: ''};
+  const DEFAULTS = {month: '2026-11'};
   const FILES = {kpis: 'data/kpis.csv', actions: 'data/actions.csv'};
   let params = {...DEFAULTS};
   const sets = {}, calcs = {}, draws = [], listeners = [];

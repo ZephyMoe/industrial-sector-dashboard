@@ -2,32 +2,31 @@
 
 A single-page executive dashboard for monthly industrial performance, organised by the PQCDSM pillars (Productivity, Quality, Cost, Delivery, Safety, Morale) plus Lean.
 
-**All figures are sample data.** The factories, targets, owners and results are illustrative placeholders that show the layout. Replace the two files in `data/` with real monthly submissions.
+**All figures are sample data.** The targets, owners and results are illustrative placeholders that show the layout. Replace the two files in `data/` with real monthly submissions.
 
 ## What it shows
 
-- KPI coverage, green and red KPI counts, and open actions
-- A scorecard per pillar, with attainment against target
-- Attainment by factory and pillar
-- The KPIs furthest from target, ranked
-- A KPI table with a six-month trend and drill-down chart
-- Corrective actions with root cause, owner, due date and status
+Everything sits in one table, grouped by pillar in the order P, Q, C, D, S, M, then Lean:
 
-Filter by reporting month, factory and pillar.
+- A header row per pillar with its status and attainment against target
+- One row per KPI: target, actual, previous month, gap, six-month trend and status
+- The open corrective action for that KPI: root cause, action, owner and due date
+
+Above the table: KPI coverage, green, amber and red counts, and open and overdue actions. Pick the reporting month at the top right.
 
 ## Data
 
 | File | One row per | Columns |
 | --- | --- | --- |
-| `data/kpis.csv` | month, factory and KPI | `month, factory, department, pillar, kpi_id, kpi, unit, direction, agg, target, actual` |
-| `data/actions.csv` | corrective action | `id, factory, department, pillar, kpi_id, kpi, root_cause, action, owner, due_date, status` |
+| `data/kpis.csv` | month and KPI | `month, department, pillar, kpi_id, kpi, unit, direction, agg, target, actual` |
+| `data/actions.csv` | corrective action | `id, department, pillar, kpi_id, kpi, root_cause, action, owner, due_date, status` |
 
-`direction` is `higher` or `lower` (which way is better). `agg` is `mean` or `sum` (how the KPI is combined across factories). Leave `actual` empty for a submission that has not arrived. `status` is `Open`, `Overdue` or `Closed`.
+`direction` is `higher` or `lower` (which way is better). `agg` is not used by the single-factory layout. Leave `actual` empty for a submission that has not arrived. `status` is `Open`, `Overdue` or `Closed`.
 
 ## Status rules
 
 - A KPI is green at or better than target, amber within 5% of target, red beyond that.
-- A pillar or factory cell is green from 99% attainment, amber from 95%, red below.
+- A pillar is green from 99% attainment, amber from 95%, red below.
 
 ## Run locally
 
