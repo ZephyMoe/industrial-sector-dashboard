@@ -84,6 +84,19 @@ div.dash-skeleton{display:block}
 .isd-foot ul{margin:var(--cds-gap-sm) 0 0;padding-left:1.2em;max-width:85ch;display:flex;flex-direction:column;gap:4px}
 .isd-sample{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 .isd-sample b{font-weight:var(--cds-font-weight-medium);color:var(--color-fg);border:1px dashed var(--color-warn);border-radius:6px;padding:1px 7px;margin-right:6px;white-space:nowrap}
+.isd-sec{display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.isd-h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:1.6rem;line-height:1.2;margin:var(--cds-gap-md) 0 0;text-wrap:balance}
+.isd-h3{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-sm) 0 0}
+.isd-esc th,.isd-esc td{padding-block:9px}
+.isd-wrapname{white-space:normal!important;min-width:150px}
+.isd-wrapname small{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted)}
+.isd-esc .isd-wrapcell{min-width:200px}
+.isd-ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:var(--cds-gap-md)}
+.isd-ladder>div{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel);padding:var(--cds-pad-md) var(--cds-pad-lg);display:flex;flex-direction:column;gap:8px;min-width:0}
+.isd-ladder h4{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.isd-ladder dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:var(--cds-font-size-caption);line-height:1.4}
+.isd-ladder dt{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted);padding-top:2px}
+.isd-ladder dd{margin:0}
 </style>
 </head>
 <body>
@@ -92,9 +105,9 @@ div.dash-skeleton{display:block}
   <header class="isd-head">
     <div class="isd-headtext">
       <p class="isd-eyebrow">PQCDSM · Lean · Monthly performance</p>
-      <h1 class="isd-title" id="top">Industrial Sector Management Dashboard</h1>
+      <h1 class="isd-title" id="top">Industrial Sector Dashboard</h1>
       <p class="isd-lede">In <b data-draw="s" data-fmt="month" data-source="summary" data-field="month" data-row="0">—</b>, <b data-draw="s" data-source="summary" data-field="on_target" data-row="0">—</b> of <b data-draw="s" data-source="summary" data-field="kpis" data-row="0">—</b> KPIs met target, with <b data-draw="s" data-source="summary" data-field="off_target" data-row="0">—</b> off target. <b data-draw="s" data-fmt="text" data-source="summary" data-field="worst_pillar" data-row="0">—</b> is the pillar furthest behind, at <b data-draw="s" data-fmt="pct" data-source="summary" data-field="worst_score" data-row="0">—</b> attainment.</p>
-      <p class="isd-sample"><b>Sample data</b>Every figure is an illustrative placeholder until the monthly submissions replace it.</p>
+      <p class="isd-sample"><b>Sample results</b>Actual, previous month and trend figures are illustrative placeholders until the monthly submissions replace them.</p>
     </div>
     <label class="isd-field"><span class="isd-lab">Period</span>
       <select class="dash-select" id="f-month" data-draw="month" aria-label="Reporting month" data-source="kpis"></select></label>
@@ -111,50 +124,50 @@ div.dash-skeleton{display:block}
 
   <div class="isd-scroll" id="scorecard">
     <table class="isd-table" data-source="scorecard" data-row-key="kpi_id">
-      <thead><tr><th data-field="kpi">KPI</th><th class="isd-num" data-field="target">Target</th><th class="isd-num" data-field="actual">Actual</th><th class="isd-num" data-field="previous">Prev. month</th><th class="isd-num" data-field="gap_pct">Gap</th><th>Trend</th><th data-field="status">Status</th><th data-field="root_cause">Root cause</th><th data-field="action">Corrective action</th><th data-field="owner">Owner</th><th data-field="due_date">Due</th></tr></thead>
-      <tbody class="isd-group" id="pillar-productivity" data-pillar="Productivity"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+      <thead><tr><th data-field="kpi">KPI</th><th class="isd-num" data-field="target">Target</th><th class="isd-num" data-field="actual">Actual</th><th class="isd-num" data-field="previous">Prev. month</th><th class="isd-num" data-field="gap_pct">Gap</th><th>Trend</th><th data-field="status">Status</th></tr></thead>
+      <tbody class="isd-group" id="pillar-productivity" data-pillar="Productivity"><tr><th colspan="7" scope="rowgroup"><span class="isd-g">
         <span class="isd-pletter" aria-hidden="true">P</span><span class="isd-gname">Productivity</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Productivity" data-field="status">—</span>
         <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Productivity" data-field="score">—</b> attainment</span>
         <span class="isd-gmeta"><b data-draw="p" data-pillar="Productivity" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Productivity" data-field="kpis">—</b> KPIs on target</span>
       </span></th></tr></tbody>
       <tbody data-draw="rows" data-pillar="Productivity"></tbody>
-      <tbody class="isd-group" id="pillar-quality" data-pillar="Quality"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+      <tbody class="isd-group" id="pillar-quality" data-pillar="Quality"><tr><th colspan="7" scope="rowgroup"><span class="isd-g">
         <span class="isd-pletter" aria-hidden="true">Q</span><span class="isd-gname">Quality</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Quality" data-field="status">—</span>
         <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Quality" data-field="score">—</b> attainment</span>
         <span class="isd-gmeta"><b data-draw="p" data-pillar="Quality" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Quality" data-field="kpis">—</b> KPIs on target</span>
       </span></th></tr></tbody>
       <tbody data-draw="rows" data-pillar="Quality"></tbody>
-      <tbody class="isd-group" id="pillar-cost" data-pillar="Cost"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+      <tbody class="isd-group" id="pillar-cost" data-pillar="Cost"><tr><th colspan="7" scope="rowgroup"><span class="isd-g">
         <span class="isd-pletter" aria-hidden="true">C</span><span class="isd-gname">Cost</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Cost" data-field="status">—</span>
         <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Cost" data-field="score">—</b> attainment</span>
         <span class="isd-gmeta"><b data-draw="p" data-pillar="Cost" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Cost" data-field="kpis">—</b> KPIs on target</span>
       </span></th></tr></tbody>
       <tbody data-draw="rows" data-pillar="Cost"></tbody>
-      <tbody class="isd-group" id="pillar-delivery" data-pillar="Delivery"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+      <tbody class="isd-group" id="pillar-delivery" data-pillar="Delivery"><tr><th colspan="7" scope="rowgroup"><span class="isd-g">
         <span class="isd-pletter" aria-hidden="true">D</span><span class="isd-gname">Delivery</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Delivery" data-field="status">—</span>
         <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Delivery" data-field="score">—</b> attainment</span>
         <span class="isd-gmeta"><b data-draw="p" data-pillar="Delivery" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Delivery" data-field="kpis">—</b> KPIs on target</span>
       </span></th></tr></tbody>
       <tbody data-draw="rows" data-pillar="Delivery"></tbody>
-      <tbody class="isd-group" id="pillar-safety" data-pillar="Safety"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+      <tbody class="isd-group" id="pillar-safety" data-pillar="Safety"><tr><th colspan="7" scope="rowgroup"><span class="isd-g">
         <span class="isd-pletter" aria-hidden="true">S</span><span class="isd-gname">Safety</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Safety" data-field="status">—</span>
         <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Safety" data-field="score">—</b> attainment</span>
         <span class="isd-gmeta"><b data-draw="p" data-pillar="Safety" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Safety" data-field="kpis">—</b> KPIs on target</span>
       </span></th></tr></tbody>
       <tbody data-draw="rows" data-pillar="Safety"></tbody>
-      <tbody class="isd-group" id="pillar-morale" data-pillar="Morale"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+      <tbody class="isd-group" id="pillar-morale" data-pillar="Morale"><tr><th colspan="7" scope="rowgroup"><span class="isd-g">
         <span class="isd-pletter" aria-hidden="true">M</span><span class="isd-gname">Morale</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Morale" data-field="status">—</span>
         <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Morale" data-field="score">—</b> attainment</span>
         <span class="isd-gmeta"><b data-draw="p" data-pillar="Morale" data-field="on_target">—</b> of <b data-draw="p" data-pillar="Morale" data-field="kpis">—</b> KPIs on target</span>
       </span></th></tr></tbody>
       <tbody data-draw="rows" data-pillar="Morale"></tbody>
-      <tbody class="isd-group" id="pillar-lean" data-pillar="Lean"><tr><th colspan="11" scope="rowgroup"><span class="isd-g">
+      <tbody class="isd-group" id="pillar-lean" data-pillar="Lean"><tr><th colspan="7" scope="rowgroup"><span class="isd-g">
         <span class="isd-pletter" aria-hidden="true">L</span><span class="isd-gname">Lean</span>
         <span class="isd-pill" data-draw="p-status" data-pillar="Lean" data-field="status">—</span>
         <span class="isd-gmeta"><b data-draw="p" data-fmt="pct" data-pillar="Lean" data-field="score">—</b> attainment</span>
@@ -164,15 +177,31 @@ div.dash-skeleton{display:block}
     </table>
   </div>
 
+  <section class="isd-sec" id="escalation">
+    <h2 class="isd-h2">Proposed Actions and Escalation</h2>
+    <p class="isd-sample"><b>Sample content</b>Root causes, actions, owners, dates and the escalation rule are illustrative proposals to be replaced by the KPI owners.</p>
+    <div class="isd-scroll">
+      <table class="isd-table isd-esc">
+        <thead><tr><th>KPI</th><th class="isd-num">Target</th><th class="isd-num">Actual</th><th class="isd-num">Gap</th><th>Root cause</th><th>Proposed action</th><th>Owner</th><th>Due</th><th>Escalation</th></tr></thead>
+        <tbody data-draw="esc"></tbody>
+      </table>
+    </div>
+    <h3 class="isd-h3">When to escalate</h3>
+    <div class="isd-ladder">
+      <div><h4><span class="isd-pill isd-none">Level 1</span>Function Manager</h4><dl><dt>Trigger</dt><dd>KPI on watch: within 5% of target.</dd><dt>When</dt><dd>At month close, with the KPI submission.</dd><dt>Response</dt><dd>Action proposed within 5 working days.</dd></dl></div>
+      <div><h4><span class="isd-pill isd-warn">Level 2</span>General Manager</h4><dl><dt>Trigger</dt><dd>KPI off target: more than 5% from target.</dd><dt>When</dt><dd>At the monthly GM review.</dd><dt>Response</dt><dd>Root cause and action agreed in the review.</dd></dl></div>
+      <div><h4><span class="isd-pill isd-bad">Level 3</span>VP</h4><dl><dt>Trigger</dt><dd>Any safety incident, or an off-target KPI whose action is overdue.</dd><dt>When</dt><dd>Safety: within 24 hours. Overdue action: the day after its due date.</dd><dt>Response</dt><dd>VP decision on resources or a new date within 48 hours.</dd></dl></div>
+    </div>
+  </section>
+
   <details class="isd-foot" id="notes">
-    <summary>How to read this table, and which KPIs are left out</summary>
+    <summary>How to read this dashboard</summary>
     <ul>
       <li>A KPI is green when it meets or beats its target, amber when it is within 5% of target, and red beyond that. A KPI with a target of zero, such as safety incidents, is green at zero and red otherwise.</li>
       <li>Gap is how far the result is from target, as a share of the target. A plus sign is better than target.</li>
       <li>Pillar attainment is the average of each KPI's result against its target, capped at 100%. A pillar is green at 99% or more, amber from 95%, and red below 95%.</li>
-      <li>Trend is the last six months of actual results. The action columns show the open corrective action logged against the KPI; a due date in red is overdue.</li>
-      <li>Left out until their owners confirm a definition, as the presentation asks: NFT, IQI, DOP, DTH, PPV %, GP %, RM / PM Average, Warehouse Gap, Out % / In %, No. of Invoice % and the unclear handwritten entries.</li>
-      <li>Targets, owners and all results are placeholders written for this layout.</li>
+      <li>Trend is the last six months of actual results. In the actions table, a due date in red is overdue.</li>
+      <li>Results, root causes, actions, owners and dates are placeholders. Targets not yet confirmed by their owners are placeholders too.</li>
     </ul>
   </details>
 </div>

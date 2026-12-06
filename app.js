@@ -7,10 +7,10 @@
 
   const parseM = d3.utcParse('%Y-%m'), fmtM = d3.utcFormat('%B %Y');
   const parseDay = d3.utcParse('%Y-%m-%d'), fmtDay = d3.utcFormat('%-d %b %Y');
-  const num = d3.format(',.2~f');
+  const num = d3.format(',.4~f');
   const has = (v) => v !== null && v !== undefined && v !== '';
   const monthName = (m) => { const d = m ? parseM(m) : null; return d ? fmtM(d) : '—'; };
-  const withUnit = (v, unit) => v == null ? '—' : num(v) + (unit === '%' ? '%' : unit === 'days' ? ' days' : unit === 'turns' ? '×' : '');
+  const withUnit = (v, unit) => v == null ? '—' : num(v) + (unit === '%' ? '%' : unit === 'days' ? ' days' : unit === 'turns' ? '×' : unit === 'sigma' ? 'σ' : unit === 'M' ? 'M' : '');
   const signed = (v, suffix) => v == null ? '—' : (v > 0 ? '+' : v < 0 ? '\u2212' : '±') + num(Math.abs(v)) + (suffix || '');
   const groupClass = (score) => score == null ? 'isd-none' : score >= GROUP_GREEN ? 'isd-ok' : score >= GROUP_AMBER ? 'isd-warn' : 'isd-bad';
   const groupStatus = (score) => score == null ? 'No data' : score >= GROUP_GREEN ? 'On target' : score >= GROUP_AMBER ? 'Watch' : 'Off target';
@@ -31,7 +31,7 @@
     return kpis.filter((r) => r.month === month).map((r) => {
       const target = +r.target, actual = value(r.actual), a = attainment(target, actual, r.direction);
       const prev = kpis.find((x) => x.kpi_id === r.kpi_id && x.month === previousMonth);
-      return {kpi_id: r.kpi_id, kpi: r.kpi, pillar: r.pillar, department: r.department, unit: r.unit, target, actual,
+      return {kpi_id: r.kpi_id, kpi: r.kpi, pillar: r.pillar, unit: r.unit, target, actual,
         previous: prev ? value(prev.actual) : null, attain: a,
         gap_pct: a == null ? null : +((a - 1) * 100).toFixed(1),
         status: a == null ? 'No data' : a >= 1 ? 'On target' : a >= WATCH ? 'Watch' : 'Off target'};
@@ -151,7 +151,7 @@
   dash.draw('rows', (tb) => {
     if (loading('scorecard', 'trend')) return;
     const all = rowsOf('scorecard'), trend = rowsOf('trend') || [];
-    if (!all) { tb.replaceChildren(noteRow(failed('scorecard') ? 'These rows could not load.' : '—', 11)); return; }
+    if (!all) { tb.replaceChildren(noteRow(failed('scorecard') ? 'These rows could not load.' : '—', 7)); return; }
     const rows = all.filter((r) => r.pillar === tb.dataset.pillar);
     tb.replaceChildren(...rows.map((r) => {
       const tr = el('tr'); tr.dataset.key = encodeURIComponent(r.kpi_id);
@@ -160,11 +160,37 @@
       const tdSpark = el('td'); tdSpark.dataset.source = 'trend';
       tdSpark.append(spark(trend.filter((t) => t.kpi_id === r.kpi_id).sort((a, c) => d3.ascending(a.month, c.month)), r.status));
       const st = el('td'), pill = el('span', 'isd-pill', r.status); setPill(pill, r.status); st.append(pill);
+      tr.append(th, el('td', 'isd-num', withUnit(r.target, r.unit)), el('td', 'isd-num', withUnit(r.actual, r.unit)), el('td', 'isd-num isd-muted', withUnit(r.previous, r.unit)),
+        gap, tdSpark, st);
+      return tr;
+    }));
+  });
+
+  // ---------- proposed actions and escalation ----------
+  // Level 3: any safety incident, or an off-target KPI whose action is overdue. Level 2: off target. Level 1: on watch.
+  function escalation(r) {
+    if (r.pillar === 'Safety' || (r.status === 'Off target' && r.action_status === 'Overdue')) return ['isd-bad', 'VP · now'];
+    if (r.status === 'Off target') return ['isd-warn', 'GM · monthly review'];
+    return ['isd-none', 'Function Manager'];
+  }
+  dash.draw('esc', (tb) => {
+    if (loading('scorecard')) return;
+    const all = rowsOf('scorecard');
+    if (!all) { tb.replaceChildren(noteRow(failed('scorecard') ? 'These rows could not load.' : '—', 9)); return; }
+    const rows = all.filter((r) => r.status === 'Off target' || (r.status === 'Watch' && r.action))
+      .sort((a, b) => d3.descending(a.status === 'Off target', b.status === 'Off target') || d3.ascending(a.gap_pct, b.gap_pct));
+    if (!rows.length) { tb.replaceChildren(noteRow('No KPI is off target this month.', 9)); return; }
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = el('tr');
+      const th = el('th', 'isd-wrapname'); th.scope = 'row'; th.append(el('span', '', r.kpi), el('small', '', r.pillar));
       const due = r.due_date ? parseDay(r.due_date) : null;
       const tdDue = el('td', r.action_status === 'Overdue' ? 'isd-t-bad' : '', r.due_date ? (due ? fmtDay(due) : r.due_date) : '—'); tdDue.style.whiteSpace = 'nowrap';
-      const text = (v, cls) => el('td', v ? cls : 'isd-muted', v || '—');
-      tr.append(th, el('td', 'isd-num', withUnit(r.target, r.unit)), el('td', 'isd-num', withUnit(r.actual, r.unit)), el('td', 'isd-num', withUnit(r.previous, r.unit)),
-        gap, tdSpark, st, text(r.root_cause, 'isd-wrapcell'), text(r.action, 'isd-wrapcell'), text(r.owner, ''), tdDue);
+      const text = (v, fallback, cls) => el('td', v ? cls : cls + ' isd-muted', v || fallback);
+      const [cls, label] = escalation(r), lv = el('td'), pill = el('span', 'isd-pill ' + cls, label); lv.append(pill);
+      tr.append(th, el('td', 'isd-num', withUnit(r.target, r.unit)), el('td', 'isd-num', withUnit(r.actual, r.unit)),
+        el('td', 'isd-num' + (r.status === 'Off target' ? ' isd-t-bad' : ''), signed(r.gap_pct, '%')),
+        text(r.root_cause, 'Root cause under review', 'isd-wrapcell'), text(r.action, 'Action to be proposed by the KPI owner', 'isd-wrapcell'),
+        text(r.owner, '—', ''), tdDue, lv);
       return tr;
     }));
   });

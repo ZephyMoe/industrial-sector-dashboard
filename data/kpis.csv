@@ -1,127 +1,223 @@
-month,department,pillar,kpi_id,kpi,unit,direction,agg,target,actual
-2026-06,Production,Productivity,OEE,OEE,%,higher,mean,85,81.9
-2026-06,Planning,Productivity,MPS,MPS Achievement,%,higher,mean,95,94.4
-2026-06,Maintenance,Productivity,DT,Downtime,%,lower,mean,5,6.1
-2026-06,Planning,Productivity,SA,Schedule Adherence,%,higher,mean,95,94.2
-2026-06,Quality,Quality,CC,Customer Complaints,count,lower,sum,5,4
-2026-06,Quality,Quality,RET,Returns,%,lower,mean,1.0,0.7
-2026-06,Quality,Quality,GMP,GMP Compliance,%,higher,mean,95,96.0
-2026-06,Quality,Quality,DEV,Deviations,count,lower,sum,4,3
-2026-06,Finance,Cost,OPEX,OPEX % of Sales,%,lower,mean,12,12.0
-2026-06,Production,Cost,WST,Waste,%,lower,mean,2.0,2.06
-2026-06,Supply Chain,Cost,INVT,Inventory Turnover,turns,higher,mean,8,7.7
-2026-06,Supply Chain,Delivery,OTIF,OTIF,%,higher,mean,95,94.6
-2026-06,Supply Chain,Delivery,SL,Service Level,%,higher,mean,97,97.2
-2026-06,Planning,Delivery,SG,Supply Gap,%,lower,mean,3,3.1
-2026-06,Supply Chain,Delivery,ELT,Export Lead Time,days,lower,mean,21,22
-2026-06,HSE,Safety,INC,Safety Incidents,count,lower,sum,0,0
-2026-06,HR,Morale,TO,Employee Turnover,%,lower,mean,2.0,1.6
-2026-06,HR,Morale,ABS,Absenteeism,%,lower,mean,3.0,3.0
-2026-06,Continuous Improvement,Lean,KZ,Kaizen Suggestions,count,higher,sum,20,21
-2026-06,Continuous Improvement,Lean,IDEA,New Ideas,count,higher,sum,10,9
-2026-06,Continuous Improvement,Lean,GB,Active Green Belt Projects,count,higher,sum,3,3
-2026-07,Production,Productivity,OEE,OEE,%,higher,mean,85,82.9
-2026-07,Planning,Productivity,MPS,MPS Achievement,%,higher,mean,95,93.4
-2026-07,Maintenance,Productivity,DT,Downtime,%,lower,mean,5,5.9
-2026-07,Planning,Productivity,SA,Schedule Adherence,%,higher,mean,95,94.4
-2026-07,Quality,Quality,CC,Customer Complaints,count,lower,sum,5,5
-2026-07,Quality,Quality,RET,Returns,%,lower,mean,1.0,0.85
-2026-07,Quality,Quality,GMP,GMP Compliance,%,higher,mean,95,96.1
-2026-07,Quality,Quality,DEV,Deviations,count,lower,sum,4,4
-2026-07,Finance,Cost,OPEX,OPEX % of Sales,%,lower,mean,12,12.2
-2026-07,Production,Cost,WST,Waste,%,lower,mean,2.0,1.88
-2026-07,Supply Chain,Cost,INVT,Inventory Turnover,turns,higher,mean,8,7.9
-2026-07,Supply Chain,Delivery,OTIF,OTIF,%,higher,mean,95,92.2
-2026-07,Supply Chain,Delivery,SL,Service Level,%,higher,mean,97,95.7
-2026-07,Planning,Delivery,SG,Supply Gap,%,lower,mean,3,2.9
-2026-07,Supply Chain,Delivery,ELT,Export Lead Time,days,lower,mean,21,22
-2026-07,HSE,Safety,INC,Safety Incidents,count,lower,sum,0,0
-2026-07,HR,Morale,TO,Employee Turnover,%,lower,mean,2.0,2.0
-2026-07,HR,Morale,ABS,Absenteeism,%,lower,mean,3.0,3.1
-2026-07,Continuous Improvement,Lean,KZ,Kaizen Suggestions,count,higher,sum,20,16
-2026-07,Continuous Improvement,Lean,IDEA,New Ideas,count,higher,sum,10,11
-2026-07,Continuous Improvement,Lean,GB,Active Green Belt Projects,count,higher,sum,3,2
-2026-08,Production,Productivity,OEE,OEE,%,higher,mean,85,82.8
-2026-08,Planning,Productivity,MPS,MPS Achievement,%,higher,mean,95,94.8
-2026-08,Maintenance,Productivity,DT,Downtime,%,lower,mean,5,5.9
-2026-08,Planning,Productivity,SA,Schedule Adherence,%,higher,mean,95,95.0
-2026-08,Quality,Quality,CC,Customer Complaints,count,lower,sum,5,5
-2026-08,Quality,Quality,RET,Returns,%,lower,mean,1.0,0.92
-2026-08,Quality,Quality,GMP,GMP Compliance,%,higher,mean,95,96.4
-2026-08,Quality,Quality,DEV,Deviations,count,lower,sum,4,4
-2026-08,Finance,Cost,OPEX,OPEX % of Sales,%,lower,mean,12,11.8
-2026-08,Production,Cost,WST,Waste,%,lower,mean,2.0,1.89
-2026-08,Supply Chain,Cost,INVT,Inventory Turnover,turns,higher,mean,8,7.8
-2026-08,Supply Chain,Delivery,OTIF,OTIF,%,higher,mean,95,94.5
-2026-08,Supply Chain,Delivery,SL,Service Level,%,higher,mean,97,96.9
-2026-08,Planning,Delivery,SG,Supply Gap,%,lower,mean,3,3.7
-2026-08,Supply Chain,Delivery,ELT,Export Lead Time,days,lower,mean,21,22
-2026-08,HSE,Safety,INC,Safety Incidents,count,lower,sum,0,1
-2026-08,HR,Morale,TO,Employee Turnover,%,lower,mean,2.0,1.6
-2026-08,HR,Morale,ABS,Absenteeism,%,lower,mean,3.0,3.1
-2026-08,Continuous Improvement,Lean,KZ,Kaizen Suggestions,count,higher,sum,20,23
-2026-08,Continuous Improvement,Lean,IDEA,New Ideas,count,higher,sum,10,11
-2026-08,Continuous Improvement,Lean,GB,Active Green Belt Projects,count,higher,sum,3,4
-2026-09,Production,Productivity,OEE,OEE,%,higher,mean,85,84.6
-2026-09,Planning,Productivity,MPS,MPS Achievement,%,higher,mean,95,95.3
-2026-09,Maintenance,Productivity,DT,Downtime,%,lower,mean,5,5.2
-2026-09,Planning,Productivity,SA,Schedule Adherence,%,higher,mean,95,94.2
-2026-09,Quality,Quality,CC,Customer Complaints,count,lower,sum,5,5
-2026-09,Quality,Quality,RET,Returns,%,lower,mean,1.0,0.71
-2026-09,Quality,Quality,GMP,GMP Compliance,%,higher,mean,95,96.0
-2026-09,Quality,Quality,DEV,Deviations,count,lower,sum,4,4
-2026-09,Finance,Cost,OPEX,OPEX % of Sales,%,lower,mean,12,11.8
-2026-09,Production,Cost,WST,Waste,%,lower,mean,2.0,2.03
-2026-09,Supply Chain,Cost,INVT,Inventory Turnover,turns,higher,mean,8,8.1
-2026-09,Supply Chain,Delivery,OTIF,OTIF,%,higher,mean,95,96.6
-2026-09,Supply Chain,Delivery,SL,Service Level,%,higher,mean,97,97.4
-2026-09,Planning,Delivery,SG,Supply Gap,%,lower,mean,3,2.7
-2026-09,Supply Chain,Delivery,ELT,Export Lead Time,days,lower,mean,21,22
-2026-09,HSE,Safety,INC,Safety Incidents,count,lower,sum,0,0
-2026-09,HR,Morale,TO,Employee Turnover,%,lower,mean,2.0,1.7
-2026-09,HR,Morale,ABS,Absenteeism,%,lower,mean,3.0,3.2
-2026-09,Continuous Improvement,Lean,KZ,Kaizen Suggestions,count,higher,sum,20,19
-2026-09,Continuous Improvement,Lean,IDEA,New Ideas,count,higher,sum,10,10
-2026-09,Continuous Improvement,Lean,GB,Active Green Belt Projects,count,higher,sum,3,4
-2026-10,Production,Productivity,OEE,OEE,%,higher,mean,85,83.1
-2026-10,Planning,Productivity,MPS,MPS Achievement,%,higher,mean,95,95.3
-2026-10,Maintenance,Productivity,DT,Downtime,%,lower,mean,5,4.9
-2026-10,Planning,Productivity,SA,Schedule Adherence,%,higher,mean,95,94.0
-2026-10,Quality,Quality,CC,Customer Complaints,count,lower,sum,5,6
-2026-10,Quality,Quality,RET,Returns,%,lower,mean,1.0,1.23
-2026-10,Quality,Quality,GMP,GMP Compliance,%,higher,mean,95,94.4
-2026-10,Quality,Quality,DEV,Deviations,count,lower,sum,4,5
-2026-10,Finance,Cost,OPEX,OPEX % of Sales,%,lower,mean,12,11.9
-2026-10,Production,Cost,WST,Waste,%,lower,mean,2.0,1.93
-2026-10,Supply Chain,Cost,INVT,Inventory Turnover,turns,higher,mean,8,8.3
-2026-10,Supply Chain,Delivery,OTIF,OTIF,%,higher,mean,95,95.5
-2026-10,Supply Chain,Delivery,SL,Service Level,%,higher,mean,97,97.4
-2026-10,Planning,Delivery,SG,Supply Gap,%,lower,mean,3,2.6
-2026-10,Supply Chain,Delivery,ELT,Export Lead Time,days,lower,mean,21,23
-2026-10,HSE,Safety,INC,Safety Incidents,count,lower,sum,0,0
-2026-10,HR,Morale,TO,Employee Turnover,%,lower,mean,2.0,1.9
-2026-10,HR,Morale,ABS,Absenteeism,%,lower,mean,3.0,3.3
-2026-10,Continuous Improvement,Lean,KZ,Kaizen Suggestions,count,higher,sum,20,22
-2026-10,Continuous Improvement,Lean,IDEA,New Ideas,count,higher,sum,10,14
-2026-10,Continuous Improvement,Lean,GB,Active Green Belt Projects,count,higher,sum,3,3
-2026-11,Production,Productivity,OEE,OEE,%,higher,mean,85,85.7
-2026-11,Planning,Productivity,MPS,MPS Achievement,%,higher,mean,95,96.0
-2026-11,Maintenance,Productivity,DT,Downtime,%,lower,mean,5,5.3
-2026-11,Planning,Productivity,SA,Schedule Adherence,%,higher,mean,95,94.3
-2026-11,Quality,Quality,CC,Customer Complaints,count,lower,sum,5,8
-2026-11,Quality,Quality,RET,Returns,%,lower,mean,1.0,1.35
-2026-11,Quality,Quality,GMP,GMP Compliance,%,higher,mean,95,94.2
-2026-11,Quality,Quality,DEV,Deviations,count,lower,sum,4,6
-2026-11,Finance,Cost,OPEX,OPEX % of Sales,%,lower,mean,12,11.2
-2026-11,Production,Cost,WST,Waste,%,lower,mean,2.0,1.96
-2026-11,Supply Chain,Cost,INVT,Inventory Turnover,turns,higher,mean,8,8.3
-2026-11,Supply Chain,Delivery,OTIF,OTIF,%,higher,mean,95,94.4
-2026-11,Supply Chain,Delivery,SL,Service Level,%,higher,mean,97,97.0
-2026-11,Planning,Delivery,SG,Supply Gap,%,lower,mean,3,2.8
-2026-11,Supply Chain,Delivery,ELT,Export Lead Time,days,lower,mean,21,23
-2026-11,HSE,Safety,INC,Safety Incidents,count,lower,sum,0,1
-2026-11,HR,Morale,TO,Employee Turnover,%,lower,mean,2.0,1.6
-2026-11,HR,Morale,ABS,Absenteeism,%,lower,mean,3.0,
-2026-11,Continuous Improvement,Lean,KZ,Kaizen Suggestions,count,higher,sum,20,26
-2026-11,Continuous Improvement,Lean,IDEA,New Ideas,count,higher,sum,10,11
-2026-11,Continuous Improvement,Lean,GB,Active Green Belt Projects,count,higher,sum,3,3
+month,pillar,kpi_id,kpi,unit,direction,target,actual
+2026-06,Productivity,P01,OEE,%,higher,85,83.4
+2026-07,Productivity,P01,OEE,%,higher,85,84.5
+2026-08,Productivity,P01,OEE,%,higher,85,84.3
+2026-09,Productivity,P01,OEE,%,higher,85,84.7
+2026-10,Productivity,P01,OEE,%,higher,85,84.7
+2026-11,Productivity,P01,OEE,%,higher,85,85.7
+2026-06,Productivity,P02,MPS Achievement,%,higher,95,95.6
+2026-07,Productivity,P02,MPS Achievement,%,higher,95,95.2
+2026-08,Productivity,P02,MPS Achievement,%,higher,95,96.0
+2026-09,Productivity,P02,MPS Achievement,%,higher,95,95.6
+2026-10,Productivity,P02,MPS Achievement,%,higher,95,96.0
+2026-11,Productivity,P02,MPS Achievement,%,higher,95,96.0
+2026-06,Productivity,P03,Downtime,%,lower,5,4.9
+2026-07,Productivity,P03,Downtime,%,lower,5,5.7
+2026-08,Productivity,P03,Downtime,%,lower,5,5.5
+2026-09,Productivity,P03,Downtime,%,lower,5,5.4
+2026-10,Productivity,P03,Downtime,%,lower,5,4.6
+2026-11,Productivity,P03,Downtime,%,lower,5,4.5
+2026-06,Productivity,P04,Schedule Adherence %,%,higher,95,93.1
+2026-07,Productivity,P04,Schedule Adherence %,%,higher,95,93.7
+2026-08,Productivity,P04,Schedule Adherence %,%,higher,95,94.6
+2026-09,Productivity,P04,Schedule Adherence %,%,higher,95,94.7
+2026-10,Productivity,P04,Schedule Adherence %,%,higher,95,95.4
+2026-11,Productivity,P04,Schedule Adherence %,%,higher,95,94.8
+2026-06,Productivity,P05,RFT,%,higher,85,84.6
+2026-07,Productivity,P05,RFT,%,higher,85,84.9
+2026-08,Productivity,P05,RFT,%,higher,85,84.3
+2026-09,Productivity,P05,RFT,%,higher,85,86.4
+2026-10,Productivity,P05,RFT,%,higher,85,85.6
+2026-11,Productivity,P05,RFT,%,higher,85,86.4
+2026-06,Quality,Q01,IQI,%,higher,95,95.0
+2026-07,Quality,Q01,IQI,%,higher,95,95.0
+2026-08,Quality,Q01,IQI,%,higher,95,95.3
+2026-09,Quality,Q01,IQI,%,higher,95,95.5
+2026-10,Quality,Q01,IQI,%,higher,95,96.0
+2026-11,Quality,Q01,IQI,%,higher,95,95.8
+2026-06,Quality,Q02,Defects / Bulk / Bulk Defects,%,lower,1.0,0.86
+2026-07,Quality,Q02,Defects / Bulk / Bulk Defects,%,lower,1.0,0.86
+2026-08,Quality,Q02,Defects / Bulk / Bulk Defects,%,lower,1.0,0.94
+2026-09,Quality,Q02,Defects / Bulk / Bulk Defects,%,lower,1.0,1.12
+2026-10,Quality,Q02,Defects / Bulk / Bulk Defects,%,lower,1.0,1.0
+2026-11,Quality,Q02,Defects / Bulk / Bulk Defects,%,lower,1.0,1.12
+2026-06,Quality,Q03,Customer Complaints,count,lower,2,2
+2026-07,Quality,Q03,Customer Complaints,count,lower,2,1
+2026-08,Quality,Q03,Customer Complaints,count,lower,2,2
+2026-09,Quality,Q03,Customer Complaints,count,lower,2,3
+2026-10,Quality,Q03,Customer Complaints,count,lower,2,1
+2026-11,Quality,Q03,Customer Complaints,count,lower,2,3
+2026-06,Quality,Q04,Returns %,%,lower,1.0,0.87
+2026-07,Quality,Q04,Returns %,%,lower,1.0,0.86
+2026-08,Quality,Q04,Returns %,%,lower,1.0,1.05
+2026-09,Quality,Q04,Returns %,%,lower,1.0,1.05
+2026-10,Quality,Q04,Returns %,%,lower,1.0,0.97
+2026-11,Quality,Q04,Returns %,%,lower,1.0,1.26
+2026-06,Quality,Q05,GMP %,%,higher,90,91.2
+2026-07,Quality,Q05,GMP %,%,higher,90,91.2
+2026-08,Quality,Q05,GMP %,%,higher,90,91.3
+2026-09,Quality,Q05,GMP %,%,higher,90,90.4
+2026-10,Quality,Q05,GMP %,%,higher,90,90.1
+2026-11,Quality,Q05,GMP %,%,higher,90,89.0
+2026-06,Quality,Q06,Deviation / Waste,%,lower,1.5,1.46
+2026-07,Quality,Q06,Deviation / Waste,%,lower,1.5,1.38
+2026-08,Quality,Q06,Deviation / Waste,%,lower,1.5,1.43
+2026-09,Quality,Q06,Deviation / Waste,%,lower,1.5,1.39
+2026-10,Quality,Q06,Deviation / Waste,%,lower,1.5,1.46
+2026-11,Quality,Q06,Deviation / Waste,%,lower,1.5,1.55
+2026-06,Quality,Q07,Sigma level,sigma,higher,4.0,4.0
+2026-07,Quality,Q07,Sigma level,sigma,higher,4.0,3.81
+2026-08,Quality,Q07,Sigma level,sigma,higher,4.0,3.85
+2026-09,Quality,Q07,Sigma level,sigma,higher,4.0,3.96
+2026-10,Quality,Q07,Sigma level,sigma,higher,4.0,4.05
+2026-11,Quality,Q07,Sigma level,sigma,higher,4.0,4.0
+2026-06,Cost,C01,GP %,%,higher,50,49.2
+2026-07,Cost,C01,GP %,%,higher,50,48.9
+2026-08,Cost,C01,GP %,%,higher,50,50.7
+2026-09,Cost,C01,GP %,%,higher,50,50.2
+2026-10,Cost,C01,GP %,%,higher,50,50.0
+2026-11,Cost,C01,GP %,%,higher,50,51.4
+2026-06,Cost,C02,PPV %,%,lower,3,3.1
+2026-07,Cost,C02,PPV %,%,lower,3,2.8
+2026-08,Cost,C02,PPV %,%,lower,3,2.9
+2026-09,Cost,C02,PPV %,%,lower,3,2.9
+2026-10,Cost,C02,PPV %,%,lower,3,3.2
+2026-11,Cost,C02,PPV %,%,lower,3,3.0
+2026-06,Cost,C03,OPEX Value % Sales,%,lower,6,6.2
+2026-07,Cost,C03,OPEX Value % Sales,%,lower,6,6.1
+2026-08,Cost,C03,OPEX Value % Sales,%,lower,6,5.8
+2026-09,Cost,C03,OPEX Value % Sales,%,lower,6,6.1
+2026-10,Cost,C03,OPEX Value % Sales,%,lower,6,6.0
+2026-11,Cost,C03,OPEX Value % Sales,%,lower,6,5.9
+2026-06,Cost,C04,Waste %,%,lower,1.5,1.39
+2026-07,Cost,C04,Waste %,%,lower,1.5,1.48
+2026-08,Cost,C04,Waste %,%,lower,1.5,1.58
+2026-09,Cost,C04,Waste %,%,lower,1.5,1.35
+2026-10,Cost,C04,Waste %,%,lower,1.5,1.46
+2026-11,Cost,C04,Waste %,%,lower,1.5,1.53
+2026-06,Cost,C05,Inventory Value / FG Value,M,lower,60,59.5
+2026-07,Cost,C05,Inventory Value / FG Value,M,lower,60,63.7
+2026-08,Cost,C05,Inventory Value / FG Value,M,lower,60,61.9
+2026-09,Cost,C05,Inventory Value / FG Value,M,lower,60,60.7
+2026-10,Cost,C05,Inventory Value / FG Value,M,lower,60,61.2
+2026-11,Cost,C05,Inventory Value / FG Value,M,lower,60,61.5
+2026-06,Cost,C06,RM / PM Average,days,lower,120,118
+2026-07,Cost,C06,RM / PM Average,days,lower,120,123
+2026-08,Cost,C06,RM / PM Average,days,lower,120,116
+2026-09,Cost,C06,RM / PM Average,days,lower,120,118
+2026-10,Cost,C06,RM / PM Average,days,lower,120,124
+2026-11,Cost,C06,RM / PM Average,days,lower,120,121
+2026-06,Cost,C07,Inventory Turnover,turns,higher,3,2.83
+2026-07,Cost,C07,Inventory Turnover,turns,higher,3,3.01
+2026-08,Cost,C07,Inventory Turnover,turns,higher,3,3.08
+2026-09,Cost,C07,Inventory Turnover,turns,higher,3,2.95
+2026-10,Cost,C07,Inventory Turnover,turns,higher,3,2.91
+2026-11,Cost,C07,Inventory Turnover,turns,higher,3,3.04
+2026-06,Cost,C08,Payment Term / DPO,days,higher,50,50
+2026-07,Cost,C08,Payment Term / DPO,days,higher,50,50
+2026-08,Cost,C08,Payment Term / DPO,days,higher,50,53
+2026-09,Cost,C08,Payment Term / DPO,days,higher,50,49
+2026-10,Cost,C08,Payment Term / DPO,days,higher,50,53
+2026-11,Cost,C08,Payment Term / DPO,days,higher,50,49
+2026-06,Cost,C09,Distribution Cost,%,lower,1,0.94
+2026-07,Cost,C09,Distribution Cost,%,lower,1,1.01
+2026-08,Cost,C09,Distribution Cost,%,lower,1,1.04
+2026-09,Cost,C09,Distribution Cost,%,lower,1,1.03
+2026-10,Cost,C09,Distribution Cost,%,lower,1,1.02
+2026-11,Cost,C09,Distribution Cost,%,lower,1,1.03
+2026-06,Delivery,D01,OTIF %,%,higher,95,93.7
+2026-07,Delivery,D01,OTIF %,%,higher,95,94.3
+2026-08,Delivery,D01,OTIF %,%,higher,95,93.8
+2026-09,Delivery,D01,OTIF %,%,higher,95,94.4
+2026-10,Delivery,D01,OTIF %,%,higher,95,94.9
+2026-11,Delivery,D01,OTIF %,%,higher,95,94.6
+2026-06,Delivery,D02,Service Level %,%,higher,97,97.2
+2026-07,Delivery,D02,Service Level %,%,higher,97,97.2
+2026-08,Delivery,D02,Service Level %,%,higher,97,97.8
+2026-09,Delivery,D02,Service Level %,%,higher,97,97.2
+2026-10,Delivery,D02,Service Level %,%,higher,97,97.0
+2026-11,Delivery,D02,Service Level %,%,higher,97,97.1
+2026-06,Delivery,D03,Supply Gap %,%,lower,3,3.1
+2026-07,Delivery,D03,Supply Gap %,%,lower,3,3.3
+2026-08,Delivery,D03,Supply Gap %,%,lower,3,2.9
+2026-09,Delivery,D03,Supply Gap %,%,lower,3,3.0
+2026-10,Delivery,D03,Supply Gap %,%,lower,3,3.4
+2026-11,Delivery,D03,Supply Gap %,%,lower,3,2.0
+2026-06,Delivery,D04,Export Lead Time,days,lower,45,45
+2026-07,Delivery,D04,Export Lead Time,days,lower,45,47
+2026-08,Delivery,D04,Export Lead Time,days,lower,45,47
+2026-09,Delivery,D04,Export Lead Time,days,lower,45,47
+2026-10,Delivery,D04,Export Lead Time,days,lower,45,46
+2026-11,Delivery,D04,Export Lead Time,days,lower,45,48
+2026-06,Delivery,D05,DIH,days,lower,120,122
+2026-07,Delivery,D05,DIH,days,lower,120,118
+2026-08,Delivery,D05,DIH,days,lower,120,130
+2026-09,Delivery,D05,DIH,days,lower,120,121
+2026-10,Delivery,D05,DIH,days,lower,120,116
+2026-11,Delivery,D05,DIH,days,lower,120,118
+2026-06,Delivery,D06,Stock Variance,count,lower,0.002,0.0017
+2026-07,Delivery,D06,Stock Variance,count,lower,0.002,0.0018
+2026-08,Delivery,D06,Stock Variance,count,lower,0.002,0.001
+2026-09,Delivery,D06,Stock Variance,count,lower,0.002,0.0017
+2026-10,Delivery,D06,Stock Variance,count,lower,0.002,0.0021
+2026-11,Delivery,D06,Stock Variance,count,lower,0.002,0.0014
+2026-06,Safety,S01,Incident,count,lower,0,0
+2026-07,Safety,S01,Incident,count,lower,0,0
+2026-08,Safety,S01,Incident,count,lower,0,1
+2026-09,Safety,S01,Incident,count,lower,0,0
+2026-10,Safety,S01,Incident,count,lower,0,0
+2026-11,Safety,S01,Incident,count,lower,0,1
+2026-06,Morale,M01,Turnover,%,lower,10,9.4
+2026-07,Morale,M01,Turnover,%,lower,10,10.0
+2026-08,Morale,M01,Turnover,%,lower,10,9.9
+2026-09,Morale,M01,Turnover,%,lower,10,10.3
+2026-10,Morale,M01,Turnover,%,lower,10,8.4
+2026-11,Morale,M01,Turnover,%,lower,10,9.2
+2026-06,Morale,M02,Absenteeism %,%,lower,10,9.6
+2026-07,Morale,M02,Absenteeism %,%,lower,10,10.2
+2026-08,Morale,M02,Absenteeism %,%,lower,10,10.4
+2026-09,Morale,M02,Absenteeism %,%,lower,10,8.6
+2026-10,Morale,M02,Absenteeism %,%,lower,10,10.5
+2026-11,Morale,M02,Absenteeism %,%,lower,10,9.3
+2026-06,Morale,M03,No. of New Ideas,count,higher,10,10
+2026-07,Morale,M03,No. of New Ideas,count,higher,10,7
+2026-08,Morale,M03,No. of New Ideas,count,higher,10,10
+2026-09,Morale,M03,No. of New Ideas,count,higher,10,12
+2026-10,Morale,M03,No. of New Ideas,count,higher,10,11
+2026-11,Morale,M03,No. of New Ideas,count,higher,10,12
+2026-06,Morale,M04,Kaizen Suggestions,count,higher,20,20
+2026-07,Morale,M04,Kaizen Suggestions,count,higher,20,20
+2026-08,Morale,M04,Kaizen Suggestions,count,higher,20,20
+2026-09,Morale,M04,Kaizen Suggestions,count,higher,20,25
+2026-10,Morale,M04,Kaizen Suggestions,count,higher,20,25
+2026-11,Morale,M04,Kaizen Suggestions,count,higher,20,23
+2026-06,Lean,L01,Green Belt Certificates,count,higher,3,4
+2026-07,Lean,L01,Green Belt Certificates,count,higher,3,2
+2026-08,Lean,L01,Green Belt Certificates,count,higher,3,4
+2026-09,Lean,L01,Green Belt Certificates,count,higher,3,3
+2026-10,Lean,L01,Green Belt Certificates,count,higher,3,3
+2026-11,Lean,L01,Green Belt Certificates,count,higher,3,4
+2026-06,Lean,L02,No. of New Ideas,count,higher,10,10
+2026-07,Lean,L02,No. of New Ideas,count,higher,10,7
+2026-08,Lean,L02,No. of New Ideas,count,higher,10,10
+2026-09,Lean,L02,No. of New Ideas,count,higher,10,12
+2026-10,Lean,L02,No. of New Ideas,count,higher,10,11
+2026-11,Lean,L02,No. of New Ideas,count,higher,10,12
+2026-06,Lean,L03,Waste Reduction,%,higher,5,5.2
+2026-07,Lean,L03,Waste Reduction,%,higher,5,5.5
+2026-08,Lean,L03,Waste Reduction,%,higher,5,4.5
+2026-09,Lean,L03,Waste Reduction,%,higher,5,4.6
+2026-10,Lean,L03,Waste Reduction,%,higher,5,5.8
+2026-11,Lean,L03,Waste Reduction,%,higher,5,5.1
+2026-06,Lean,L04,NPD,count,higher,4,3
+2026-07,Lean,L04,NPD,count,higher,4,3
+2026-08,Lean,L04,NPD,count,higher,4,5
+2026-09,Lean,L04,NPD,count,higher,4,5
+2026-10,Lean,L04,NPD,count,higher,4,5
+2026-11,Lean,L04,NPD,count,higher,4,4
+2026-06,Lean,L05,Lean Cost Saving Projects,count,higher,6,6
+2026-07,Lean,L05,Lean Cost Saving Projects,count,higher,6,5
+2026-08,Lean,L05,Lean Cost Saving Projects,count,higher,6,7
+2026-09,Lean,L05,Lean Cost Saving Projects,count,higher,6,8
+2026-10,Lean,L05,Lean Cost Saving Projects,count,higher,6,6
+2026-11,Lean,L05,Lean Cost Saving Projects,count,higher,6,8

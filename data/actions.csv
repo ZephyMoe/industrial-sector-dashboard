@@ -1,10 +1,9 @@
-id,department,pillar,kpi_id,kpi,root_cause,action,owner,due_date,status
-A-101,Quality,Quality,CC,Customer Complaints,Seal failures on filling line 2 after a nozzle change,Requalify nozzles and add an in-process seal check every 30 minutes,Quality Manager,2026-11-25,Overdue
-A-102,Quality,Quality,GMP,GMP Compliance,Housekeeping and gowning gaps found in the October audit,Close audit findings and re-audit the filling hall,Quality Manager,2026-12-15,Open
-A-103,Quality,Quality,DEV,Deviations,Deviations raised against the same seal defect,Complete root-cause investigation and update the line clearance SOP,QA Lead,2026-12-10,Open
-A-104,Maintenance,Productivity,DT,Downtime,Repeated gearbox stops on the packing line,Replace gearbox and start weekly vibration checks,Maintenance Manager,2026-11-28,Overdue
-A-105,Production,Productivity,OEE,OEE,Long changeovers between pack sizes,Run a SMED workshop on line 3 changeovers,Production Manager,2026-12-20,Open
-A-106,HSE,Safety,INC,Safety Incidents,Forklift near-collision at the loading bay became a recordable incident,Mark pedestrian lanes and retrain forklift drivers,HSE Manager,2026-12-05,Overdue
-A-107,Supply Chain,Delivery,ELT,Export Lead Time,Export documents prepared after loading,Prepare documents in parallel with production release,Logistics Manager,2026-12-18,Open
-A-108,HR,Morale,ABS,Absenteeism,November absenteeism figure not submitted,Submit the missing November HR data,HR Manager,2026-12-08,Open
-A-098,Production,Cost,WST,Waste,Overfill on the 1 L line,Recalibrate fillers and tighten the checkweigher limits,Production Manager,2026-10-30,Closed
+id,pillar,kpi_id,kpi,root_cause,action,owner,due_date,status
+A-101,Quality,Q02,Defects / Bulk / Bulk Defects,Bulk viscosity drifting out of spec on two mixing batches,Tighten in-process checks and recalibrate the mixing tank load cells,Quality Manager,2026-12-12,Open
+A-102,Quality,Q03,Customer Complaints,Seal failures on filling line 2 after a nozzle change,Requalify nozzles and add a seal check every 30 minutes,Quality Manager,2026-11-25,Overdue
+A-103,Quality,Q04,Returns %,Returned lots traced to the same seal defect,Quarantine affected lots and agree replacement with customers,Supply Chain Manager,2026-12-10,Open
+A-104,Delivery,D04,Export Lead Time,Export documents prepared only after loading,Prepare documents in parallel with production release,Logistics Manager,2026-11-30,Overdue
+A-105,Safety,S01,Incident,Forklift near-collision at the loading bay became a recordable incident,Mark pedestrian lanes and retrain forklift drivers,HSE Manager,2026-12-08,Open
+A-106,Quality,Q06,Deviation / Waste,Deviations raised against the same seal defect,Complete the investigation and update the line clearance SOP,QA Lead,2026-12-15,Open
+A-107,Cost,C09,Distribution Cost,Part-loaded trucks on short routes,Consolidate deliveries into fixed weekly routes,Logistics Manager,2026-12-20,Open
+A-108,Cost,C05,Inventory Value / FG Value,Slow-moving finished goods held above plan,Run a clearance plan and cut the next production campaign,Planning Manager,2026-12-22,Open
