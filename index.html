@@ -7,7 +7,7 @@
 <meta name="description" content="PQCDSM and Lean monthly performance dashboard for the industrial sector. Sample data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Serif:wght@400;600&display=swap">
 <style>
 /* Layout: one executive screen, summary first, then pillar, factory, KPI and action detail. */
 :root{color-scheme:light;
@@ -97,6 +97,25 @@ div.dash-skeleton{display:block}
 .isd-ladder dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:var(--cds-font-size-caption);line-height:1.4}
 .isd-ladder dt{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted);padding-top:2px}
 .isd-ladder dd{margin:0}
+
+/* bigger, bolder text */
+html{font-size:122%}
+:root{--cds-font-weight-medium:700}
+.isd{font-weight:600}
+.isd-title{font-weight:600}
+.isd-h2{font-weight:600}
+.isd-lede b{font-weight:700}
+.isd-eyebrow,.isd-lab,.isd-stats dt,.isd-table thead th,.isd-h3,.isd-ladder dt,.isd-wrapname small{font-weight:700}
+.isd-stats dd{font-weight:600}
+.isd-stats small,.isd-sample,.isd-gmeta{font-weight:600}
+.isd-table{font-weight:600;font-size:.95rem}
+.isd-table thead th{font-size:.78rem}
+.isd-table .isd-num,.isd-table tbody th{font-weight:700}
+.isd-pletter{font-weight:600}
+.isd-pill{font-weight:700}
+.isd-pill::before{width:9px;height:9px}
+.dash-select{font-weight:600}
+.isd-table svg{width:88px;height:24px}
 </style>
 </head>
 <body>
